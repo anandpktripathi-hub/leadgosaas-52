@@ -1,0 +1,4 @@
+[2023-11-09 12:10:14] local.INFO: {"code":206,"message":"Currency not available","trace":"PMNT0706.654CCC26.00003D56","success":false,"payment_url":null}  
+[2023-11-09 12:10:19] local.INFO: {"code":206,"message":"Currency not available","trace":"PMNT0705.654CCC2B.00003D68","success":false,"payment_url":null}  
+[2023-11-09 12:11:17] local.INFO: {"code":206,"message":"Currency not available","trace":"PMNT0706.654CCC65.00003D57","success":false,"payment_url":null}  
+[2023-11-09 12:11:55] local.INFO: {"code":206,"message":"Currency not available","trace":"PMNT0705.654CCC8A.00003D69","success":false,"payment_url":null}  
